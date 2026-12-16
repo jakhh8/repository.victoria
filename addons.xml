@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.victoria" version="1.0.0" name="Victoria" provider-name="jakhh8">
+<addon id="skin.victoria" version="1.0.1" name="Victoria" provider-name="jakhh8">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="plugin.video.victoria.helper" version="1.0.0"/>
@@ -30,7 +30,7 @@
 		<description lang="en_US">Crash free, clean and optimized. Victoria looks very pretty.</description>
 	</extension>
 </addon>
-<addon id="plugin.video.victoria.helper" name="Victoria Skin Helper" version="1.0.0" provider-name="Victoria">
+<addon id="plugin.video.victoria.helper" name="Victoria Skin Helper" version="1.0.1" provider-name="Victoria">
     <requires>
         <import addon="xbmc.python" version="3.0.1"/>
     </requires>
